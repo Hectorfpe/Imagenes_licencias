@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id_noticia": "012",
+  "id_prueba": null,
+  "id_imagen": "012-img-008",
+  "version": 1,
+  "es_prueba": false,
+  "ruta": "noticias/012/012-img-008-v001.jpg",
+  "ruta_manifiesto": "noticias/012/012-img-008-v001.json",
+  "sha256": "5c759e6d475b44e9b26cc657177afcc63e41b7da23fb6c974af45f06650ee4f5",
+  "bytes": 58729,
+  "ancho": 640,
+  "alto": 360,
+  "formato": "JPEG",
+  "url": "https://raw.githubusercontent.com/Hectorfpe/Imagenes_licencias/main/noticias/012/012-img-008-v001.jpg"
+}
